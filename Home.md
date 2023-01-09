@@ -42,7 +42,7 @@ dotnet {MY_ASSEMBLY}.dll -m -s -S create-table.sql scripts/delete.sproc.sql -c {
 
 ### Execute Deployment via CMD
 ```
-{MY_ASSEMBLY}.exe -m -s create-table.sql scripts/delete.sproc.sql -c {FullContextName}
+{MY_ASSEMBLY}.exe -m -s -S create-table.sql scripts/delete.sproc.sql -c {FullContextName}
 ```
 
 ## Arguments / Options
